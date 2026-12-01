@@ -101,9 +101,9 @@ public class SnippetController {
         return queries.get(id);
     }
 
-    @GetMapping("/topo")
+    @GetMapping("/tommi")
     public String saludoTopo() {
-        return "Hola Topo";
+        return "Hola Tommi";
     }
 
     @DeleteMapping("/{id}")
